@@ -1,0 +1,4 @@
+S->Ab Bb
+A->ab +B @C 
+B->*C
+C->BA Cb

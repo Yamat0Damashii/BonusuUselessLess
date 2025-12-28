@@ -1,0 +1,4 @@
+S->{Q} P (ZZ)
+Q->i iP iZ
+P->*P j \e
+Z->+Z
